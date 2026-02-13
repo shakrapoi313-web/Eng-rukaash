@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head style="background-color: aqua;">
+    <title>Student Form</title>
+</head>
+<body>
+    <header>
+
+ <pre> <a href="form.html">Form Page</a>                                            <a href="report.html">Report Page</a>                                            <a href="logout.html">Logout</a></pre>
+
+
+ <bre> <a href="stdform.html" target="_self">student form</a></bre>                                                 <bre>  <a href="employee.html" target="_self">Employee Form</a></bre>                                                <bre>  <a href="subjform.html" target="_self">subject form</a></bre>
+
+    <h2>Student Registration Form</h2>
+
+    <form action="dashboad.html" method="get">
+
+        <label>Full Name:</label><br>
+        <input type="text" name="fullname"><br><br>
+
+        <label>Student ID:</label><br>
+        <input type="text" name="studentid"><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email"><br><br>
+
+        <label>Gender:</label><br>
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <br><br>
+
+        <label>Course:</label><br>
+        <select name="course">
+            <option value="IT">IT</option>
+            <option value="Business">Business</option>
+            <option value="Engineering">Engineering</option>
+        </select>
+        <br><br>
+
+        <label>Address:</label><br>
+        <textarea name="address" rows="4" cols="30"></textarea>
+        <br><br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+    </form>
+
+</body>
+</html>
